@@ -1,9 +1,5 @@
 name: Update Baselines
 on:
-  push:
-    branches: [main]
-    paths:
-      - .github/workflows/update-baselines.yml
   workflow_dispatch:
 permissions:
   contents: write
