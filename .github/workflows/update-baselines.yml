@@ -1,0 +1,30 @@
+name: Update Baselines
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: update-baselines-main
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test --update-snapshots
+      - name: Commit and push baselines
+        run: |
+          git add -- ':(glob)tests/**/*-snapshots/*.png'
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update Linux Playwright baseline snapshots"
+          git push origin HEAD:main

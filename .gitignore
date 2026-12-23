@@ -1,0 +1,5 @@
+node_modules/
+test-results/
+playwright-report/
+visual-report/
+tests/**/*-snapshots/*-win32.png

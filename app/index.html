@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="DeployGrid puts every frontend release check in one place.">
+    <title>DeployGrid — Release confidence for frontend teams</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="icon-logo" viewBox="0 0 32 32">
+        <rect width="32" height="32" rx="8" fill="#5737db"/>
+        <path d="M8 16l8-5.5 8 5.5-8 5.5L8 16zm0 5 8 5.5 8-5.5M8 11l8-5.5 8 5.5" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="icon-arrow" viewBox="0 0 20 20">
+        <path d="M4.5 10h10.75m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="icon-check" viewBox="0 0 20 20">
+        <path d="m5 10 3.25 3.25L15 6.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="icon-box" viewBox="0 0 24 24">
+        <path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3zM4 7.5l8 4.5 8-4.5M12 12v9m-4-15.75 8 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="icon-play" viewBox="0 0 20 20">
+        <path d="m7.5 5.25 7 4.75-7 4.75v-9.5z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="icon-menu" viewBox="0 0 24 24">
+        <path d="M5 8h14M5 16h14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+      </symbol>
+    </svg>
+
+    <main>
+      <section id="hero-section" aria-labelledby="hero-title">
+        <header class="site-header">
+          <div class="container header-content">
+            <a class="brand" href="/">
+              <svg width="32" height="32" aria-hidden="true"><use href="#icon-logo"/></svg>
+              <span>DeployGrid</span>
+            </a>
+            <nav class="desktop-nav" aria-label="Main navigation">
+              <a href="#release-checks">Features</a>
+              <a href="#pricing-section">Pricing</a>
+              <a href="#docs">Docs</a>
+              <a href="#changelog">Changelog</a>
+            </nav>
+            <a class="button button-outline header-trial" href="#pricing-section">Start free trial</a>
+            <details class="mobile-menu">
+              <summary aria-label="Menu">
+                <svg width="22" height="22" aria-hidden="true"><use href="#icon-menu"/></svg>
+              </summary>
+              <nav aria-label="Mobile navigation">
+                <a href="#release-checks">Features</a>
+                <a href="#pricing-section">Pricing</a>
+                <a href="#docs">Docs</a>
+                <a href="#changelog">Changelog</a>
+              </nav>
+            </details>
+          </div>
+        </header>
+
+        <div class="container hero-content">
+          <div class="hero-copy">
+            <h1 id="hero-title">Release confidence <span>for frontend teams.</span></h1>
+            <p>Bring build, visual review, and deployment checks together so everyone knows what’s ready to ship.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#pricing-section">
+                Start free trial
+                <svg width="18" height="18" aria-hidden="true"><use href="#icon-arrow"/></svg>
+              </a>
+              <a class="button button-outline" href="#release-preview">
+                <svg width="18" height="18" aria-hidden="true"><use href="#icon-play"/></svg>
+                View live demo
+              </a>
+            </div>
+          </div>
+
+          <div class="release-backdrop">
+            <article id="release-preview" class="release-card" aria-labelledby="release-title">
+              <div class="release-header">
+                <div class="release-icon">
+                  <svg width="23" height="23" aria-hidden="true"><use href="#icon-box"/></svg>
+                </div>
+                <div>
+                  <h2 id="release-title">Release overview</h2>
+                  <p>deploygrid / storefront</p>
+                </div>
+              </div>
+              <div class="release-meta">
+                <div class="release-version">
+                  <strong>v2.8.0</strong>
+                  <span>Production</span>
+                </div>
+                <span class="release-status">Ready to ship</span>
+              </div>
+              <ul id="release-checks" class="release-checks" aria-label="Release checks">
+                <li>
+                  <svg width="20" height="20" aria-hidden="true"><use href="#icon-check"/></svg>
+                  Build &amp; tests <span>Passed</span>
+                </li>
+                <li>
+                  <svg width="20" height="20" aria-hidden="true"><use href="#icon-check"/></svg>
+                  Visual review <span>Approved</span>
+                </li>
+                <li>
+                  <svg width="20" height="20" aria-hidden="true"><use href="#icon-check"/></svg>
+                  Deployment checks <span>Passed</span>
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing-section" aria-labelledby="pricing-title">
+        <div class="container">
+          <div class="pricing-heading">
+            <h2 id="pricing-title">Plans for every release cycle</h2>
+            <p>Start with one project and add more as your team grows.</p>
+          </div>
+
+          <div class="pricing-grid">
+            <article class="plan">
+              <h3>Starter</h3>
+              <p class="plan-description">For small teams shipping their first project.</p>
+              <p class="plan-price"><strong>$19</strong><span>/mo</span></p>
+              <ul class="plan-features">
+                <li><svg width="18" height="18" aria-hidden="true"><use href="#icon-check"/></svg>1 project</li>
+                <li><svg width="18" height="18" aria-hidden="true"><use href="#icon-check"/></svg>3 team members</li>
+                <li><svg width="18" height="18" aria-hidden="true"><use href="#icon-check"/></svg>Build and visual checks</li>
+                <li><svg width="18" height="18" aria-hidden="true"><use href="#icon-check"/></svg>30-day release history</li>
+              </ul>
+              <a class="button button-outline" href="#docs">Choose Starter</a>
+            </article>
+
+            <article class="plan plan-featured">
+              <div class="plan-heading">
+                <h3>Team</h3>
+                <span class="plan-badge">Most popular</span>
+              </div>
+              <p class="plan-description">For teams shipping across multiple projects.</p>
+              <p class="plan-price"><strong>$49</strong><span>/mo</span></p>
+              <ul class="plan-features">
+                <li><svg width="18" height="18" aria-hidden="true"><use href="#icon-check"/></svg>10 projects</li>
+                <li><svg width="18" height="18" aria-hidden="true"><use href="#icon-check"/></svg>15 team members</li>
+                <li><svg width="18" height="18" aria-hidden="true"><use href="#icon-check"/></svg>Required release approvals</li>
+                <li><svg width="18" height="18" aria-hidden="true"><use href="#icon-check"/></svg>90-day release history</li>
+              </ul>
+              <a class="button button-primary" href="#docs">Choose Team</a>
+            </article>
+
+            <article class="plan">
+              <h3>Scale</h3>
+              <p class="plan-description">For organizations with complex release workflows.</p>
+              <p class="plan-price"><strong>$129</strong><span>/mo</span></p>
+              <ul class="plan-features">
+                <li><svg width="18" height="18" aria-hidden="true"><use href="#icon-check"/></svg>Unlimited projects</li>
+                <li><svg width="18" height="18" aria-hidden="true"><use href="#icon-check"/></svg>Unlimited team members</li>
+                <li><svg width="18" height="18" aria-hidden="true"><use href="#icon-check"/></svg>Single sign-on and audit logs</li>
+                <li><svg width="18" height="18" aria-hidden="true"><use href="#icon-check"/></svg>1-year release history</li>
+              </ul>
+              <a class="button button-outline" href="#docs">Choose Scale</a>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="container site-footer">
+      <div id="docs">
+        <h2>Docs</h2>
+        <p>Open the <a href="#release-preview">sample release</a> to see which checks need to pass before a deployment is ready.</p>
+      </div>
+      <div id="changelog">
+        <h2>Changelog</h2>
+        <p><strong>v2.8.0</strong> adds visual review approval to the release overview.</p>
+      </div>
+    </footer>
+  </body>
+</html>

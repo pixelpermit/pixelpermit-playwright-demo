@@ -1,0 +1,12 @@
+{
+  "name": "pixelpermit-playwright-demo",
+  "private": true,
+  "scripts": {
+    "serve": "node app/server.mjs",
+    "test:visual": "playwright test",
+    "test:visual:update": "playwright test --update-snapshots"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}
