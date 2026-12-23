@@ -80,6 +80,7 @@ summary:focus-visible {
   display: flex;
   gap: 32px;
   align-items: center;
+  max-width: 344px;
 }
 
 .desktop-nav a,
@@ -183,6 +184,14 @@ summary:focus-visible {
 
 .hero-actions .button {
   min-height: 48px;
+}
+
+@media (min-width: 701px) {
+  .hero-actions .button-primary {
+    align-self: end;
+    min-height: 38px;
+    padding-inline: 12px;
+  }
 }
 
 .release-backdrop {
@@ -376,6 +385,8 @@ summary:focus-visible {
 }
 
 .plan-badge {
+  position: relative;
+  top: -6px;
   padding: 4px 9px;
   border-radius: 20px;
   background: #ece4ff;
@@ -435,6 +446,10 @@ summary:focus-visible {
 
 .plan .button {
   margin-top: auto;
+}
+
+.plan-featured .button {
+  margin-bottom: 14px;
 }
 
 .site-footer {
@@ -552,8 +567,8 @@ summary:focus-visible {
 
   .hero-actions {
     display: grid;
-    gap: 8px;
-    margin-top: 21px;
+    gap: 0;
+    margin-top: 10px;
   }
 
   .release-backdrop {
